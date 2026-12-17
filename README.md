@@ -32,7 +32,7 @@
 
 
 
-                                      Overhauled Star-Up menu
+                                      MacOs' Traffic Lights For Each App!
 
 
 
@@ -42,6 +42,16 @@
 
 
 
+
+
+
+
+
+
+
+
+
+                                          Custom Start Menu! 
 
 
 <img width="656" height="440" alt="Screenshot 2026-12-17 160951" src="https://github.com/user-attachments/assets/b09c28e5-438e-4947-bf43-c0ef4bc4052b" />
