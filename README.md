@@ -17,7 +17,8 @@
 
 
 <p align="center">
-  <img src="your-image-url-here.png" alt="Image Description" width="400">
+  <img src="<img width="79" height="39" alt="Screenshot 2026-12-17 160745" src="https://github.com/user-attachments/assets/cf836d9d-b79f-414d-a9d6-107537b2cff1" />
+.png" alt="Image Description" width="400">
 </p>
 
 
