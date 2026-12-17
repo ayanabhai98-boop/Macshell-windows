@@ -1,17 +1,17 @@
 
 # Macshell-windows
-<img width="79" height="39" alt="Screenshot 2026-12-17 160745" src="https://github.com/user-attachments/assets/1415cf63-9177-4f08-8045-a67e28f05c67" />
+                  <img width="79" height="39" alt="Screenshot 2026-12-17 160745" src="https://github.com/user-            attachments/assets/1415cf63-9177-4f08-8045-a67e28f05c67" />
 
 
 
-Adds MacOs traffic Lights
+                                             Adds MacOs traffic Lights
 
 
-<img width="690" height="128" alt="Screenshot 2026-12-17 160855" src="https://github.com/user-attachments/assets/269ddee7-fcd5-4371-978b-235a70e38bc6" />
+                             <img width="690" height="128" alt="Screenshot 2026-12-17 160855" src="https://github.com/user-attachments/assets/269ddee7-fcd5-4371-978b-235a70e38bc6" />
 
 
 
-Animated Dock
+                                                  Animated Dock
 
 With MacOs' SpotLiight!
 
