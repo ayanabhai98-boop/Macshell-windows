@@ -5,7 +5,11 @@
 
 
 
-                                             macOS-style dock
+                                            Mac-Os Styled Dock!
+
+
+
+
 
 
 
@@ -17,6 +21,18 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+                                      Overhauled Star-Up menu
 
 
 
