@@ -5,7 +5,7 @@
 
 
 
-MacOs Styled Dock!
+                                             macOS-style dock
 
 
 
